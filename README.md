@@ -14,6 +14,10 @@ Python (Pandas, NumPy)
 Seaborn & Matplotlib
 Jupyter Notebook
 
+📂 Dataset
+The dataset used in this project is the Olist Brazilian E-Commerce Dataset, which is publicly available.
+Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
 📊 Key Insights
 Revenue is highly concentrated in a few states (SP, RJ, MG)
 Only 16 product categories contribute to ~80% of total revenue
