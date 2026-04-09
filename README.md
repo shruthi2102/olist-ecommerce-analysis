@@ -15,7 +15,7 @@ Seaborn & Matplotlib
 Jupyter Notebook
 
 📂 Dataset
-The dataset used in this project is the Olist Brazilian E-Commerce Dataset, which is publicly available.
+The dataset used in this project is the Olist Brazilian E-Commerce Dataset, which is publicly available.       
 Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 📊 Key Insights
